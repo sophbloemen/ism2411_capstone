@@ -1,6 +1,6 @@
 # ISM2411 Capstone — Accounts Payable Ledger Analysis
 
-[![Capstone video](https://img.youtube.com/vi/VIDEO_ID/0.jpg)](https://www.youtube.com/watch?v=VIDEO_ID)
+[![Capstone video]https://youtu.be/7pSIjQZ8OlA
 
 # How to Run
 1. Install the required packages: `pip install pandas matplotlib seaborn`
