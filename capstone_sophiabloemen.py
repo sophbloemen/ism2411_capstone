@@ -34,7 +34,6 @@ print(df.describe())
 #  - Categories have wrong capitals, extra spaces, 2 misspellings
 #  - Blank cells in department and days_to_pay
 #  - Exact duplicate rows
-#  - days_to_pay contains 9999 
 
 # ── 2. CLEAN ──────────────────────────────────────────────────
 # Reason: Standardize column names make code easier to read
