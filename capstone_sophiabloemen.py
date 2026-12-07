@@ -5,7 +5,7 @@ Date: 12/1/2026
 Business Question 1: Which department has the highest average invoice amount, and what is driving it — more invoices or bigger invoices?
 Business Question 2:  Are there expense categories with a disproportionately high share of credit memos (negative amount rows)?
 Business Question 3: What share of total spending comes from invoices above the 90th percentile?
-AI Usage: I used Gemini to change the phrasing of the original business questions so they used the accounting terms, to double check that I caught all issues in the data, and to help fix terminal errors when running my script.
+AI Usage: I used Gemini to change the phrasing of the original business questions so they used the accounting terms, to double check that I caught all issues in the data, and to help fix terminal errors when running my script. Also to assist with chart coding.
 """
 
 from pathlib import Path
@@ -27,14 +27,14 @@ df.info()
 print(df.isnull().sum())
 print(df.describe())
 
-# DATA QUALITY ISSUES OBSERVED (Milestone 13: edit this list in your own words)
+# DATA QUALITY ISSUES OBSERVED 
 #  - Column names have spaces and capitals
-#  - Invoice dates in mixed formats, some junk (TBD, pending), some blank
-#  - Amount stored as text with "$" and ","; negatives written "-$45.00"
-#  - Expense categories have wrong capitals, extra spaces, 2 misspellings
+#  - Invoice dates in mixed formats, some junk, some blank
+#  - Amount stored as text with "$" and ","
+#  - Categories have wrong capitals, extra spaces, 2 misspellings
 #  - Blank cells in department and days_to_pay
 #  - Exact duplicate rows
-#  - days_to_pay contains 9999 (impossible placeholder)
+#  - days_to_pay contains 9999 
 
 # ── 2. CLEAN ──────────────────────────────────────────────────
 # Reason: Standardize column names make code easier to read
